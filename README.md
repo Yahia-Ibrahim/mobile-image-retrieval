@@ -169,3 +169,6 @@ dependencies:
 - CMake: `3.22.1`
 - MinSDK: `24` (FAISS requirement)
 
+You can download the android APK via the following link:
+https://drive.google.com/file/d/19lsakIdaic18KgVjfnyE4QIEiMtuebyM/view?usp=drive_link
+
